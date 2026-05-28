@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "document-ocr-pipeline"
+version = "0.1.0"
+description = "End-to-end pipeline for document processing and OCR"
+authors = ["Senior Python Developer"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+opencv-python-headless = "^4.10.0"
+numpy = "^1.26.0"
+requests = "^2.32.0"
+python-docx = "^1.1.0"
+loguru = "^0.7.2"
+python-dotenv = "^1.0.1"
+pydantic = "^2.7.0"
+PyYAML = "^6.0.1"
+pytesseract = "^0.3.10"
+paddleocr = "^2.9.1"
+paddlepaddle = "^2.6.0"
+easyocr = "^1.7.1"
+torch = { source = "pytorch-cpu", version = "*" }
+torchvision = { source = "pytorch-cpu", version = "*" }
+transformers = "^4.40.0"
+timm = "^1.0.0"
+pillow = "^10.0.0"
+scikit-learn = "^1.4.0"
+scipy = "^1.13.0"
+scikit-image = "^0.23.0"
+
+[[tool.poetry.source]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+priority = "explicit"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
